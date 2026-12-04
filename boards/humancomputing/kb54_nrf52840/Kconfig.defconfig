@@ -70,6 +70,9 @@ endchoice
 config ZMK_SLEEP
     default y
 
+config ZMK_IDLE_SLEEP_TIMEOUT
+    default 3600000
+
 # Battery
 config ZMK_BATTERY_REPORTING
     default y
